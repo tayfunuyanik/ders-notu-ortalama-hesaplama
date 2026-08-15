@@ -11,20 +11,20 @@ public class Main {
         double notOrtalamasi = 0;
         Scanner inp = new Scanner(System.in);
 
-        System.out.print("ONEMLI NOT: 0 ve 100 arasinda olmayan notlar gecersiz sayilacaktir!");
+        System.out.print("ÖNEMLİ NOT: 0 ve 100 arasında olmayan notlar geçersiz sayılacaktır!");
         System.out.print("Matematik Notunuz:");
         matematik = inp.nextInt();
 
         System.out.print("Fizik Notunuz: ");
         fizik = inp.nextInt();
 
-        System.out.print("Turkce Notunuz: ");
+        System.out.print("Türkçe Notunuz: ");
         turkce = inp.nextInt();
 
         System.out.print("Kimya Notunuz: ");
         kimya = inp.nextInt();
 
-        System.out.print("Muzik Notunuz: ");
+        System.out.print("Müzik Notunuz: ");
         muzik = inp.nextInt();
 
         //Matematik
@@ -32,7 +32,7 @@ public class Main {
             toplamNot = toplamNot + matematik;
             gecerliNotSayisi++;
         } else {
-            System.out.print("Matematik notu gecersiz, ortalamaya eklenmedi.");
+            System.out.print("Matematik notu geçersiz, ortalamaya eklenmedi.");
         }
 
         //Fizik
@@ -40,7 +40,7 @@ public class Main {
             toplamNot = toplamNot + fizik;
             gecerliNotSayisi++;
         } else {
-            System.out.print("Fizik notu gecersiz, ortalamaya eklenmedi.");
+            System.out.print("Fizik notu geçersiz, ortalamaya eklenmedi.");
         }
 
         //Turkce
@@ -48,7 +48,7 @@ public class Main {
             toplamNot = toplamNot + turkce;
             gecerliNotSayisi++;
         } else {
-            System.out.print("Turkce notu gecersiz, ortalamaya eklenmedi.");
+            System.out.print("Türkçe notu geçersiz, ortalamaya eklenmedi.");
         }
 
         //Kimya
@@ -56,7 +56,7 @@ public class Main {
             toplamNot = toplamNot + kimya;
             gecerliNotSayisi++;
         } else {
-            System.out.print("Kimya notu gecersiz, ortalamaya eklenmedi.");
+            System.out.print("Kimya notu geçersiz, ortalamaya eklenmedi.");
         }
 
         //Muzik
@@ -64,20 +64,20 @@ public class Main {
             toplamNot = toplamNot + muzik;
             gecerliNotSayisi++;
         } else {
-            System.out.print("Muzik notu gecersiz, ortalamaya eklenmedi.");
+            System.out.print("Müzik notu geçersiz, ortalamaya eklenmedi.");
         }
 
         if (gecerliNotSayisi > 0) {
             notOrtalamasi = (double) toplamNot / gecerliNotSayisi;
             if (notOrtalamasi >= 55) {
-                System.out.println("Not ortalamaniz: " + notOrtalamasi);
-                System.out.print("Gectiniz.");
+                System.out.println("Not ortalamanız: " + notOrtalamasi);
+                System.out.print("Geçtiniz.");
             } else {
-                System.out.print("Not ortalamaniz: " + notOrtalamasi);
-                System.out.print("Kaldiniz");
+                System.out.print("Not ortalamanız: " + notOrtalamasi);
+                System.out.print("Kaldınız");
             }
         }  else {
-            System.out.print("Gecerli not girilmedigi icin ortalama hesaplanamadi!");
+            System.out.print("Geçerli not girilmediği için ortalama hesaplanamadı!");
         }
     }
 }
